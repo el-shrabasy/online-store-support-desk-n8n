@@ -1,0 +1,140 @@
+{
+  "Orders": [
+    {
+      "order_id": "O-1001",
+      "customer_id": "C-101",
+      "customer_name": "Nadia Hassan",
+      "product": "Mechanical Keyboard K2",
+      "amount_egp": "1800",
+      "order_date": "2026-11-28",
+      "days_since_order": "6",
+      "status": "Delivered",
+      "tracking_number": "TRK-8801",
+      "estimated_arrival": "2026-11-30"
+    },
+    {
+      "order_id": "O-1002",
+      "customer_id": "C-102",
+      "customer_name": "Karim Adel",
+      "product": "Bluetooth Headphones Pro",
+      "amount_egp": "1200",
+      "order_date": "2026-10-25",
+      "days_since_order": "40",
+      "status": "Delivered",
+      "tracking_number": "TRK-8802",
+      "estimated_arrival": "2026-10-27"
+    },
+    {
+      "order_id": "O-1003",
+      "customer_id": "C-103",
+      "customer_name": "Salma Tarek",
+      "product": "27-inch Gaming Monitor",
+      "amount_egp": "3500",
+      "order_date": "2026-11-29",
+      "days_since_order": "5",
+      "status": "Delivered",
+      "tracking_number": "TRK-8803",
+      "estimated_arrival": "2026-12-01"
+    },
+    {
+      "order_id": "O-1004",
+      "customer_id": "C-104",
+      "customer_name": "Omar Youssef",
+      "product": "USB-C Hub 7-in-1",
+      "amount_egp": "450",
+      "order_date": "2026-12-02",
+      "days_since_order": "2",
+      "status": "Processing",
+      "tracking_number": "TRK-8804",
+      "estimated_arrival": "2026-12-06"
+    },
+    {
+      "order_id": "O-1005",
+      "customer_id": "C-105",
+      "customer_name": "Mona Ali",
+      "product": "Wireless Ergonomic Mouse",
+      "amount_egp": "420",
+      "order_date": "2026-12-01",
+      "days_since_order": "3",
+      "status": "In Transit (Cairo Hub)",
+      "tracking_number": "TRK-8805",
+      "estimated_arrival": "2026-12-05"
+    }
+  ],
+  "Products": [
+    {
+      "product_id": "P-201",
+      "name": "Wireless Ergonomic Mouse",
+      "category": "Accessories",
+      "price_egp": "420",
+      "in_stock": "Yes",
+      "stock_qty": "24",
+      "description": "2.4GHz wireless optical mouse, silent clicks, USB receiver"
+    },
+    {
+      "product_id": "P-202",
+      "name": "Compact Wireless Mouse M1",
+      "category": "Accessories",
+      "price_egp": "350",
+      "in_stock": "Yes",
+      "stock_qty": "15",
+      "description": "Lightweight wireless mouse, 1600 DPI, 12-month battery"
+    },
+    {
+      "product_id": "P-203",
+      "name": "Pro Gaming Wireless Mouse",
+      "category": "Accessories",
+      "price_egp": "890",
+      "in_stock": "Yes",
+      "stock_qty": "8",
+      "description": "Dual-mode Bluetooth/2.4GHz gaming mouse, 16000 DPI"
+    },
+    {
+      "product_id": "P-204",
+      "name": "Mechanical Keyboard K2",
+      "category": "Keyboards",
+      "price_egp": "1800",
+      "in_stock": "Yes",
+      "stock_qty": "12",
+      "description": "Hot-swappable RGB mechanical keyboard, brown switches"
+    },
+    {
+      "product_id": "P-205",
+      "name": "USB-C Hub 7-in-1",
+      "category": "Accessories",
+      "price_egp": "450",
+      "in_stock": "Yes",
+      "stock_qty": "30",
+      "description": "HDMI 4K, 3x USB 3.0, SD/TF reader, 100W PD"
+    },
+    {
+      "product_id": "P-206",
+      "name": "27-inch Gaming Monitor",
+      "category": "Monitors",
+      "price_egp": "3500",
+      "in_stock": "Yes",
+      "stock_qty": "5",
+      "description": "144Hz IPS Full HD monitor with adjustable stand"
+    }
+  ],
+  "Returns": [
+    {
+      "return_id": "R-001",
+      "order_id": "O-1001",
+      "customer_id": "C-101",
+      "reason": "Wrong color",
+      "refund_amount_egp": "1800",
+      "days_since_order": "6",
+      "status": "Approved",
+      "created_at": "2026-12-01"
+    }
+  ],
+  "Profiles": [
+    {
+      "customer_id": "C-105",
+      "preference": "Evening delivery after 6 PM",
+      "summary": "Prefers delivery after 6 PM",
+      "status": "active"
+    }
+  ]
+}
